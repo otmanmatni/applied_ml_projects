@@ -1,0 +1,12 @@
+{
+  "period": "2025-04-15 to 2025-05-25",
+  "observation": "IPP negative deviation vs previous year (mean change -10%).",
+  "potential_drivers": [
+    "Rainfall lower vs previous year (-59%).",
+    "LAI lower vs previous year (-14%)."
+  ],
+  "context": [
+    "Static factors: altitude=350m, soil_quality=0.7",
+    "Method: inter-annual comparison + multi-source factor check."
+  ]
+}

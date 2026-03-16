@@ -1,0 +1,2 @@
+Toy cognitive-state indicator (EEG energy per trial)
+Outlier trials (|z|>2): [4]

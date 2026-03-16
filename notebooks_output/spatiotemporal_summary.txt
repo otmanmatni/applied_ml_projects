@@ -1,0 +1,5 @@
+Spatiotemporal index demo (toy example)
+Period: 2025-04-15 -> 2025-05-25
+Detected anomaly count (z<-2): 18
+Explanation: IPP negative deviation vs previous year (mean change -10%).
+Drivers: Rainfall lower vs previous year (-59%). LAI lower vs previous year (-14%).
